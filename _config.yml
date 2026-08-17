@@ -1,2 +1,4 @@
 theme: jekyll-theme-midnight
 title: KagonKhan
+description: C++ — graphics, simulation, and the odd library. Mostly an excuse to find out where the frame budget goes.
+show_downloads: false
