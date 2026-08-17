@@ -2,3 +2,13 @@ theme: jekyll-theme-midnight
 title: KagonKhan
 description: C++ — graphics, simulation, and the odd library. Mostly an excuse to find out where the frame budget goes.
 show_downloads: false
+
+# This key replaces Jekyll's defaults rather than adding to them, so the
+# usual suspects have to be repeated or a local `bundle install` gets built
+# as site content.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - Images/particles/SHOTLIST.md # notes to self, not a page
